@@ -1,0 +1,28 @@
+body {
+    font-family: Arial;
+    background: #eee;
+}
+
+form {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    background: white;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+#mensagem {
+    color: red;
+}
